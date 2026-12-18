@@ -1,0 +1,9 @@
+﻿out/
+artifacts/
+*.exe
+*.pdb
+*.bak
+*.tmp
+index.json
+panel-size.txt
+__pycache__/
